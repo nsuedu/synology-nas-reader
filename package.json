@@ -1,0 +1,21 @@
+{
+  "name": "obsidian-synology-reader",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --experimental-strip-types --test test/*.test.ts",
+    "check": "tsc --noEmit",
+    "build": "npm run check && node scripts/build.mjs",
+    "smoke": "node --test test/bundle-smoke.cjs"
+  },
+  "dependencies": {
+    "@noble/hashes": "2.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1",
+    "obsidian": "1.14.4",
+    "typescript": "5.6.3"
+  },
+  "license": "MIT"
+}

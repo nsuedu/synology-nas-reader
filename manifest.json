@@ -1,0 +1,9 @@
+{
+  "id": "synology-nas-reader",
+  "name": "Synology NAS Reader",
+  "version": "0.1.0",
+  "minAppVersion": "1.8.7",
+  "description": "Download notes and attachments incrementally from a Synology NAS.",
+  "author": "Synology NAS Reader contributors",
+  "isDesktopOnly": false
+}
